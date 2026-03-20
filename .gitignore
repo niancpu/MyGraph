@@ -1,6 +1,3 @@
-/VibeCoder/**
-/doc/decisions.md
-
 # models
 models/
 *.gguf
