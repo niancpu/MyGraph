@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from mygraph.models import CharSpan, Entity
 
-DEFAULT_LABELS = ["人物", "公司", "技术", "产品", "地点", "事件"]
+DEFAULT_LABELS = ["人物", "组织", "方法", "产品", "地点", "事件"]
 
 
 class EntityExtractor:
