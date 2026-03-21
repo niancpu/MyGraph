@@ -1,3 +1,9 @@
 # models
 models/
 *.gguf
+
+# cache
+.cache/
+
+# test files
+experiments/gliner2-role-cls/test_nothink.py
